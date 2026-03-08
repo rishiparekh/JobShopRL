@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.env
+*.ipynb
+
+#vscode
+.vscode
+
+
+# Models and results (optional — remove if you want to include them)
+models/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
